@@ -1,0 +1,28 @@
+{
+  "name": "dsh-pdf-toolchain",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PDF parsing toolchain for DeepSeek Harness: text, render, edit, repair and PDF/A validation with auto-provisioned dependencies.",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PDF toolchain",
+    "description": "Parse, render, edit, repair and validate PDFs. Dependencies install themselves on first load."
+  }
+}

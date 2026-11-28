@@ -1,0 +1,4 @@
+- insert:
+    - id: pdf-toolchain
+      name: dsh-pdf-toolchain
+      config: {}
