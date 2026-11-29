@@ -1,6 +1,6 @@
 {
   "name": "dsh-pdf-toolchain",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "PDF parsing toolchain for DeepSeek Harness: text, render, edit, repair and PDF/A validation with auto-provisioned dependencies.",

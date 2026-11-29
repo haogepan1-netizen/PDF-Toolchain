@@ -1,4 +1,6 @@
-# PDF-Toolchain
+# PDF-Toolchain（7z 版 · v1.1.0）
+
+> 本版把隔离解压切换为系统 `7z`，其余逻辑与 v1.0.0 一致；veraPDF 的嵌套 jar 仍用 Python 兜底。
 
 > 给 DeepSeek Harness 用的 PDF 工具链插件。装上即用：**不选库、不勾选、不进设置页**，第一次加载时把依赖全部装好，之后只多出六个 PDF 工具。
 
